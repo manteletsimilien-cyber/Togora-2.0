@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.dart_tool/
+.flutter-plugins
+build/
+.env
+.idea/
+.vscode/
